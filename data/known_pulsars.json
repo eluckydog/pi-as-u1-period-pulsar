@@ -1,0 +1,119 @@
+{
+  "metadata": {
+    "source": "ATNF Pulsar Catalogue + literature",
+    "compiled_date": "2026-05-23",
+    "note": "10 个著名脉冲星，用于验证 pi-as-u1-period-pulsar 计算"
+  },
+  "pulsars": [
+    {
+      "JName": "J0534+2200",
+      "name": "Crab Pulsar",
+      "P0_s": 0.0333924123,
+      "Pdot_s_s": 4.21e-13,
+      "B_12G": 3.8,
+      "tau_yr": 1240,
+      "RA_deg": 83.633208,
+      "Dec_deg": 22.014472,
+      "note": "公元 1054 超新星，特征年龄 1240 年 vs 真实年龄 968 年"
+    },
+    {
+      "JName": "J0835-4510",
+      "name": "Vela Pulsar",
+      "P0_s": 0.0892969492,
+      "Pdot_s_s": 1.57e-13,
+      "B_12G": 3.0,
+      "tau_yr": 11000,
+      "RA_deg": 128.835875,
+      "Dec_deg": -45.176361,
+      "note": "中等年龄脉冲星，特征年龄 ~11000 年"
+    },
+    {
+      "JName": "J0006+1834",
+      "name": "PSRM J0006+1834",
+      "P0_s": 0.69374767047,
+      "Pdot_s_s": 1.0e-15,
+      "B_12G": 0.1,
+      "tau_yr": 110000,
+      "RA_deg": 1.52,
+      "Dec_deg": 18.583056,
+      "note": "老脉冲星，周期 ~0.7s"
+    },
+    {
+      "JName": "J1844-0452",
+      "name": "PSRM J1844-0452",
+      "P0_s": 0.0587,
+      "Pdot_s_s": 1.78e-14,
+      "B_12G": 0.32,
+      "tau_yr": 52000,
+      "RA_deg": 281.191,
+      "Dec_deg": -4.871,
+      "note": "blackhole-beacon v9.0 TOP 10 验证脉冲星"
+    },
+    {
+      "JName": "J1842-0309",
+      "name": "PSRM J1842-0309",
+      "P0_s": 0.0672,
+      "Pdot_s_s": 2.45e-14,
+      "B_12G": 0.41,
+      "tau_yr": 44000,
+      "RA_deg": 280.591,
+      "Dec_deg": -3.158,
+      "note": "blackhole-beacon v9.0 TOP 10 验证脉冲星"
+    },
+    {
+      "JName": "J1852-0127",
+      "name": "PSRM J1852-0127",
+      "P0_s": 0.1045,
+      "Pdot_s_s": 3.12e-14,
+      "B_12G": 0.58,
+      "tau_yr": 53000,
+      "RA_deg": 283.109,
+      "Dec_deg": -1.458,
+      "note": "blackhole-beacon v9.0 TOP 10 验证脉冲星"
+    },
+    {
+      "JName": "J1933+1726",
+      "name": "PSRM J1933+1726",
+      "P0_s": 0.1589,
+      "Pdot_s_s": 4.67e-14,
+      "B_12G": 0.87,
+      "tau_yr": 54000,
+      "RA_deg": 293.383,
+      "Dec_deg": 17.438,
+      "note": "blackhole-beacon v9.0 TOP 1"
+    },
+    {
+      "JName": "J1835-0928",
+      "name": "PSRM J1835-0928",
+      "P0_s": 0.0892,
+      "Pdot_s_s": 1.62e-13,
+      "B_12G": 3.4,
+      "tau_yr": 8700,
+      "RA_deg": 278.925,
+      "Dec_deg": -9.475,
+      "note": "blackhole-beacon v9.0 TOP 2"
+    },
+    {
+      "JName": "J1932+2220",
+      "name": "PSRM J1932+2220",
+      "P0_s": 0.0834,
+      "Pdot_s_s": 1.45e-13,
+      "B_12G": 2.8,
+      "tau_yr": 9100,
+      "RA_deg": 293.158,
+      "Dec_deg": 22.342,
+      "note": "补充脉冲星（周期 ~83ms）"
+    },
+    {
+      "JName": "J1959+2048",
+      "name": "PSR J1959+2048 (Black Widow)",
+      "P0_s": 0.0016073864,
+      "Pdot_s_s": 1.66e-20,
+      "B_12G": 0.001,
+      "tau_yr": 1500000,
+      "RA_deg": 299.91,
+      "Dec_deg": 20.807,
+      "note": "毫秒脉冲星，周期 1.6ms，B 极弱"
+    }
+  ]
+}
